@@ -1,0 +1,1208 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<WebUIModel csempeMod="MENU" id="NAV_J15" info="Sorszámtartomány iránti kérelem" mainDocumentId="NAV_J15" major="1" minor="20" mukodesiMod="NORMAL" name="NAV_J15" templateType="single" tipus="KERELEM" webDefaultLength="4" webInfo="Sorszámtartomány iránti kérelem elszámolása" webName="NAV_J15" webOnell="false">
+    <Form id="NAV_J15" name="NAV_J15" webDefaultLength="4" webInfo="Sorszámtartomány iránti kérelem elszámolása" webName="NAV_J15">
+        <Assistants>
+            <AssistantItem id="ROOT_ASSISTANTITEM" leaf="false" name="Mezők hozzáadása" pos="0"/>
+            <TileAssistants/>
+        </Assistants>
+        <Attachements>
+            <ATCSIZES size="0MB" sum_size="0MB" rsize="2147483647" rsum_size="2147483647"/>
+        </Attachements>
+        <DynamicStructure id="120013" maxCount="3267">
+            <PartIndex fgId="120013" index="0"/>
+        </DynamicStructure>
+        <FieldGroup defaultGroup="false" index="0" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120051.html" fgroupType="NORMAL" id="120051" name="Azonosítás" wId="FG1">
+            <Fid>0A0001E0001KA</Fid>
+            <Fid>0A0001E0001LA</Fid>
+            <Fid>0A0001E0001EA</Fid>
+            <Fid>0A0001E0001CA</Fid>
+            <Fid>0A0001E0001FA</Fid>
+            <Fid>0A0001E0001GA</Fid>
+            <Fid>0A0001E0001HA</Fid>
+            <Fid>0A0001E0001IA</Fid>
+            <Fid>0A0001E0001JA</Fid>
+            <Fid>0A0001E0001MA</Fid>
+            <Layout type="GROUP" wId="FG1_G1">
+                <Layout type="INLINE" wId="FG1_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG1">
+                        <Field id="0A0001E0001KA" label="Adószáma" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ADOIG" webLength="2" wId="FG1_G1_I1_IG1_F1" calculated="false" default="false" help="D_344.html" irids="3" mask="########-#-##" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G1_I1_IG2">
+                        <Field id="0A0001E0001LA" label="Adóazonosító jele" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ADOAZON" webLength="2" wId="FG1_G1_I1_IG2_F1" calculated="false" default="false" help="D_343.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="2" longLabel="false" type="VERTICAL" wId="FG1_V2">
+                <Field id="0A0001E0001EA" label="Engedélyszáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="ENGSZ" webLength="2" wId="FG1_V2_F1" calculated="false" default="false" help="D_4851.html" irids="5" mask="########" maxLength="8" metaType="1"/>
+            </Layout>
+            <Layout grid="12" longLabel="false" type="VERTICAL" wId="FG1_V3">
+                <Field id="0A0001E0001CA" label="Neve" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="NEV" webLength="12" wId="FG1_V3_F1" calculated="false" default="false" irids="8" maxLength="70" metaType="1"/>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G4">
+                <Layout type="INLINE" wId="FG1_G4_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG1_G4_I1_IG1">
+                        <Field id="0A0001E0001FA" label="Irsz.:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="IRSZ" webLength="1" wId="FG1_G4_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####" maxLength="4" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="11" type="INLINE_GROUP" wId="FG1_G4_I1_IG2">
+                        <Field id="0A0001E0001GA" label="Város, község" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="VAROS" webLength="11" wId="FG1_G4_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="30" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout type="GROUP" wId="FG1_G5">
+                <Layout type="INLINE" wId="FG1_G5_I1">
+                    <Layout fixGrid="false" grid="8" type="INLINE_GROUP" wId="FG1_G5_I1_IG1">
+                        <Field id="0A0001E0001HA" label="Pf., út, utca" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="UTCA" webLength="8" wId="FG1_G5_I1_IG1_F1" calculated="false" default="false" irids="8" maxLength="41" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G5_I1_IG2">
+                        <Field id="0A0001E0001IA" label="hsz." labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="HSZ" webLength="2" wId="FG1_G5_I1_IG2_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG1_G5_I1_IG3">
+                        <Field id="0A0001E0001JA" label="emelet, ajtó" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="EM" webLength="2" wId="FG1_G5_I1_IG3_F1" calculated="false" default="false" irids="8" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG1_V6">
+                <Field id="0A0001E0001MA" label="Telefonszáma:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TEL" webLength="4" wId="FG1_V6_F1" calculated="false" default="false" irids="8" maxLength="20" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="1" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120054" name="Pótlólagos igény" wId="FG2">
+            <Fid>0A0001F0001AA</Fid>
+            <Fid>0A0001D505A</Fid>
+            <Layout type="GROUP" wId="FG2_G1">
+                <Layout type="INLINE" wId="FG2_G1_I1">
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG2_G1_I1_IG1">
+                        <Field id="0A0001F0001AA" label="Pótlólagos igénylés:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="CHECKBOX" vid="POTIGENY" webLength="2" wId="FG2_G1_I1_IG1_F1" calculated="false" default="false" help="D_4748.html" irids="9" metaType="4"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG2_G1_I1_IG2">
+                        <Field id="0A0001D505A" label="Hivatkozott ügyszám:" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="kapcsiktsz" webLength="3" wId="FG2_G1_I1_IG2_F1" calculated="false" default="false" help="D_30682.html" irids="3" mask="##########" maxLength="10" metaType="1"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="2" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" webHelp="G_120055.html" fgroupType="NORMAL" id="120055" name="Felhasználási időszak:" wId="FG3">
+            <Fid>0A0001G0001RA</Fid>
+            <Fid>120056</Fid>
+            <Fid>0A0001G0001SA</Fid>
+            <Layout type="GROUP" wId="FG3_G1">
+                <Layout type="INLINE" wId="FG3_G1_I1">
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G1_I1_IG1">
+                        <Field id="0A0001G0001RA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="BTOL" webLength="3" wId="FG3_G1_I1_IG1_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG3_G1_I1_IG2">
+                        <Field id="120056" label="-" mandatory="false" readonly="false" searcher="false" style="text--size-18 text--bold text--align-center" type="LABEL" webLength="1" wId="FG3_G1_I1_IG2_F1" calculated="false" default="false" irids="0" metaType="0"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG3_G1_I1_IG3">
+                        <Field id="0A0001G0001SA" label="" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="DATE" vid="BIG" webLength="3" wId="FG3_G1_I1_IG3_F1" calculated="false" default="false" irids="3" mask="####.##.##" maxLength="8" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup defaultGroup="false" index="3" maxCount="0" toggleSwitch="false" type="SIMPLE" visualType="open" fgroupType="NORMAL" id="120057" name="Mezőcsoport" wId="FG4">
+            <Fid>0A0001H002A</Fid>
+            <Layout grid="4" longLabel="false" type="VERTICAL" wId="FG4_V1">
+                <Field id="0A0001H002A" label="Bejelentő azonosító" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="BEJAZON" webLength="4" wId="FG4_V1_F1" calculated="false" default="false" irids="3" mask="##########" maxLength="10" metaType="1"/>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="4" maxCount="99" nextId="120014" toggleSwitch="false" type="DYNAMIC" visualType="open" webHelp="G_120013.html" fgroupType="NORMAL" id="120013" name="A felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége" wId="FG5">
+            <Fid>0BXXXXB0001FA</Fid>
+            <Fid>0BXXXXB0001AA</Fid>
+            <Fid>0BXXXXB0001BA</Fid>
+            <Fid>0BXXXXB0001CA</Fid>
+            <Fid>0BXXXXB0001DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG5_G1">
+                <Layout type="INLINE" wId="FG5_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG5_G1_I1_IG1">
+                        <Field id="0BXXXXB0001FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ01" webLength="1" wId="FG5_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="3" type="INLINE_GROUP" wId="FG5_G1_I1_IG2">
+                        <Field id="0BXXXXB0001AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ01" webLength="3" wId="FG5_G1_I1_IG2_F1" calculated="false" default="false" help="D_4576.html" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG3">
+                        <Field id="0BXXXXB0001BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP01" webLength="2" wId="FG5_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" help="D_4577.html" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG5_G1_I1_IG4">
+                        <Field id="0BXXXXB0001CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV01" webLength="4" wId="FG5_G1_I1_IG4_F1" calculated="true" default="false" help="D_4578.html" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG5_G1_I1_IG5">
+                        <Field id="0BXXXXB0001DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY01" webLength="2" wId="FG5_G1_I1_IG5_F1" calculated="false" default="false" help="D_4677.html" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120015" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120014" name="Mezőcsoport" wId="FG6">
+            <Fid>0BXXXXB0002FA</Fid>
+            <Fid>0BXXXXB0002AA</Fid>
+            <Fid>0BXXXXB0002BA</Fid>
+            <Fid>0BXXXXB0002CA</Fid>
+            <Fid>0BXXXXB0002DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG6_G1">
+                <Layout type="INLINE" wId="FG6_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG6_G1_I1_IG1">
+                        <Field id="0BXXXXB0002FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ02" webLength="1" wId="FG6_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_G1_I1_IG2">
+                        <Field id="0BXXXXB0002AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ02" webLength="4" wId="FG6_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG6_G1_I1_IG3">
+                        <Field id="0BXXXXB0002BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP02" webLength="2" wId="FG6_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_G1_I1_IG4">
+                        <Field id="0BXXXXB0002CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV02" webLength="4" wId="FG6_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG6_G1_I1_IG5">
+                        <Field id="0BXXXXB0002DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY02" webLength="4" wId="FG6_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120016" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120015" name="Mezőcsoport" wId="FG7">
+            <Fid>0BXXXXB0003FA</Fid>
+            <Fid>0BXXXXB0003AA</Fid>
+            <Fid>0BXXXXB0003BA</Fid>
+            <Fid>0BXXXXB0003CA</Fid>
+            <Fid>0BXXXXB0003DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG7_G1">
+                <Layout type="INLINE" wId="FG7_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG7_G1_I1_IG1">
+                        <Field id="0BXXXXB0003FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ03" webLength="1" wId="FG7_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG2">
+                        <Field id="0BXXXXB0003AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ03" webLength="4" wId="FG7_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG7_G1_I1_IG3">
+                        <Field id="0BXXXXB0003BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP03" webLength="2" wId="FG7_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG4">
+                        <Field id="0BXXXXB0003CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV03" webLength="4" wId="FG7_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG7_G1_I1_IG5">
+                        <Field id="0BXXXXB0003DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY03" webLength="4" wId="FG7_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120017" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120016" name="Mezőcsoport" wId="FG8">
+            <Fid>0BXXXXB0004FA</Fid>
+            <Fid>0BXXXXB0004AA</Fid>
+            <Fid>0BXXXXB0004BA</Fid>
+            <Fid>0BXXXXB0004CA</Fid>
+            <Fid>0BXXXXB0004DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG8_G1">
+                <Layout type="INLINE" wId="FG8_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG8_G1_I1_IG1">
+                        <Field id="0BXXXXB0004FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ04" webLength="1" wId="FG8_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_G1_I1_IG2">
+                        <Field id="0BXXXXB0004AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ04" webLength="4" wId="FG8_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG8_G1_I1_IG3">
+                        <Field id="0BXXXXB0004BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP04" webLength="2" wId="FG8_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_G1_I1_IG4">
+                        <Field id="0BXXXXB0004CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV04" webLength="4" wId="FG8_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG8_G1_I1_IG5">
+                        <Field id="0BXXXXB0004DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY04" webLength="4" wId="FG8_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120026" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120017" name="Mezőcsoport" wId="FG9">
+            <Fid>0BXXXXB0005FA</Fid>
+            <Fid>0BXXXXB0005AA</Fid>
+            <Fid>0BXXXXB0005BA</Fid>
+            <Fid>0BXXXXB0005CA</Fid>
+            <Fid>0BXXXXB0005DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG9_G1">
+                <Layout type="INLINE" wId="FG9_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG9_G1_I1_IG1">
+                        <Field id="0BXXXXB0005FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ05" webLength="1" wId="FG9_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_G1_I1_IG2">
+                        <Field id="0BXXXXB0005AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ05" webLength="4" wId="FG9_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG9_G1_I1_IG3">
+                        <Field id="0BXXXXB0005BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP05" webLength="2" wId="FG9_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_G1_I1_IG4">
+                        <Field id="0BXXXXB0005CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV05" webLength="4" wId="FG9_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG9_G1_I1_IG5">
+                        <Field id="0BXXXXB0005DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY05" webLength="4" wId="FG9_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120019" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120026" name="Mezőcsoport" wId="FG10">
+            <Fid>0BXXXXB0006FA</Fid>
+            <Fid>0BXXXXB0006AA</Fid>
+            <Fid>0BXXXXB0006BA</Fid>
+            <Fid>0BXXXXB0006CA</Fid>
+            <Fid>0BXXXXB0006DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG10_G1">
+                <Layout type="INLINE" wId="FG10_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG10_G1_I1_IG1">
+                        <Field id="0BXXXXB0006FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ06" webLength="1" wId="FG10_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_G1_I1_IG2">
+                        <Field id="0BXXXXB0006AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ06" webLength="4" wId="FG10_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG10_G1_I1_IG3">
+                        <Field id="0BXXXXB0006BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP06" webLength="2" wId="FG10_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_G1_I1_IG4">
+                        <Field id="0BXXXXB0006CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV06" webLength="4" wId="FG10_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG10_G1_I1_IG5">
+                        <Field id="0BXXXXB0006DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY06" webLength="4" wId="FG10_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120020" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120019" name="Mezőcsoport" wId="FG11">
+            <Fid>0BXXXXB0007FA</Fid>
+            <Fid>0BXXXXB0007AA</Fid>
+            <Fid>0BXXXXB0007BA</Fid>
+            <Fid>0BXXXXB0007CA</Fid>
+            <Fid>0BXXXXB0007DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG11_G1">
+                <Layout type="INLINE" wId="FG11_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG11_G1_I1_IG1">
+                        <Field id="0BXXXXB0007FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ07" webLength="1" wId="FG11_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_G1_I1_IG2">
+                        <Field id="0BXXXXB0007AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ07" webLength="4" wId="FG11_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG11_G1_I1_IG3">
+                        <Field id="0BXXXXB0007BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP07" webLength="2" wId="FG11_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_G1_I1_IG4">
+                        <Field id="0BXXXXB0007CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV07" webLength="4" wId="FG11_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG11_G1_I1_IG5">
+                        <Field id="0BXXXXB0007DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY07" webLength="4" wId="FG11_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120027" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120020" name="Mezőcsoport" wId="FG12">
+            <Fid>0BXXXXB0008FA</Fid>
+            <Fid>0BXXXXB0008AA</Fid>
+            <Fid>0BXXXXB0008BA</Fid>
+            <Fid>0BXXXXB0008CA</Fid>
+            <Fid>0BXXXXB0008DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG12_G1">
+                <Layout type="INLINE" wId="FG12_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG12_G1_I1_IG1">
+                        <Field id="0BXXXXB0008FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ08" webLength="1" wId="FG12_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG12_G1_I1_IG2">
+                        <Field id="0BXXXXB0008AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ08" webLength="4" wId="FG12_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG12_G1_I1_IG3">
+                        <Field id="0BXXXXB0008BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP08" webLength="2" wId="FG12_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG12_G1_I1_IG4">
+                        <Field id="0BXXXXB0008CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV08" webLength="4" wId="FG12_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG12_G1_I1_IG5">
+                        <Field id="0BXXXXB0008DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY08" webLength="4" wId="FG12_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120025" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120027" name="Mezőcsoport" wId="FG13">
+            <Fid>0BXXXXB0009FA</Fid>
+            <Fid>0BXXXXB0009AA</Fid>
+            <Fid>0BXXXXB0009BA</Fid>
+            <Fid>0BXXXXB0009CA</Fid>
+            <Fid>0BXXXXB0009DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG13_G1">
+                <Layout type="INLINE" wId="FG13_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG13_G1_I1_IG1">
+                        <Field id="0BXXXXB0009FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ09" webLength="1" wId="FG13_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_G1_I1_IG2">
+                        <Field id="0BXXXXB0009AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ09" webLength="4" wId="FG13_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG13_G1_I1_IG3">
+                        <Field id="0BXXXXB0009BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP09" webLength="2" wId="FG13_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_G1_I1_IG4">
+                        <Field id="0BXXXXB0009CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV09" webLength="4" wId="FG13_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG13_G1_I1_IG5">
+                        <Field id="0BXXXXB0009DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY09" webLength="4" wId="FG13_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120022" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120025" name="Mezőcsoport" wId="FG14">
+            <Fid>0BXXXXB0010FA</Fid>
+            <Fid>0BXXXXB0010AA</Fid>
+            <Fid>0BXXXXB0010BA</Fid>
+            <Fid>0BXXXXB0010CA</Fid>
+            <Fid>0BXXXXB0010DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG14_G1">
+                <Layout type="INLINE" wId="FG14_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG14_G1_I1_IG1">
+                        <Field id="0BXXXXB0010FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ10" webLength="1" wId="FG14_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_G1_I1_IG2">
+                        <Field id="0BXXXXB0010AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ10" webLength="4" wId="FG14_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG14_G1_I1_IG3">
+                        <Field id="0BXXXXB0010BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP10" webLength="2" wId="FG14_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_G1_I1_IG4">
+                        <Field id="0BXXXXB0010CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV10" webLength="4" wId="FG14_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG14_G1_I1_IG5">
+                        <Field id="0BXXXXB0010DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY10" webLength="4" wId="FG14_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120023" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120022" name="Mezőcsoport" wId="FG15">
+            <Fid>0BXXXXB0011FA</Fid>
+            <Fid>0BXXXXB0011AA</Fid>
+            <Fid>0BXXXXB0011BA</Fid>
+            <Fid>0BXXXXB0011CA</Fid>
+            <Fid>0BXXXXB0011DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG15_G1">
+                <Layout type="INLINE" wId="FG15_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG15_G1_I1_IG1">
+                        <Field id="0BXXXXB0011FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ11" webLength="1" wId="FG15_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_G1_I1_IG2">
+                        <Field id="0BXXXXB0011AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ11" webLength="4" wId="FG15_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG15_G1_I1_IG3">
+                        <Field id="0BXXXXB0011BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP11" webLength="2" wId="FG15_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_G1_I1_IG4">
+                        <Field id="0BXXXXB0011CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV11" webLength="4" wId="FG15_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG15_G1_I1_IG5">
+                        <Field id="0BXXXXB0011DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY11" webLength="4" wId="FG15_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120024" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120023" name="Mezőcsoport" wId="FG16">
+            <Fid>0BXXXXB0012FA</Fid>
+            <Fid>0BXXXXB0012AA</Fid>
+            <Fid>0BXXXXB0012BA</Fid>
+            <Fid>0BXXXXB0012CA</Fid>
+            <Fid>0BXXXXB0012DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG16_G1">
+                <Layout type="INLINE" wId="FG16_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG16_G1_I1_IG1">
+                        <Field id="0BXXXXB0012FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ12" webLength="1" wId="FG16_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG16_G1_I1_IG2">
+                        <Field id="0BXXXXB0012AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ12" webLength="4" wId="FG16_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG16_G1_I1_IG3">
+                        <Field id="0BXXXXB0012BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP12" webLength="2" wId="FG16_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG16_G1_I1_IG4">
+                        <Field id="0BXXXXB0012CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV12" webLength="4" wId="FG16_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG16_G1_I1_IG5">
+                        <Field id="0BXXXXB0012DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY12" webLength="4" wId="FG16_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120028" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120024" name="Mezőcsoport" wId="FG17">
+            <Fid>0BXXXXB0013FA</Fid>
+            <Fid>0BXXXXB0013AA</Fid>
+            <Fid>0BXXXXB0013BA</Fid>
+            <Fid>0BXXXXB0013CA</Fid>
+            <Fid>0BXXXXB0013DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG17_G1">
+                <Layout type="INLINE" wId="FG17_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG17_G1_I1_IG1">
+                        <Field id="0BXXXXB0013FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ13" webLength="1" wId="FG17_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG17_G1_I1_IG2">
+                        <Field id="0BXXXXB0013AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ13" webLength="4" wId="FG17_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG17_G1_I1_IG3">
+                        <Field id="0BXXXXB0013BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP13" webLength="2" wId="FG17_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG17_G1_I1_IG4">
+                        <Field id="0BXXXXB0013CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV13" webLength="4" wId="FG17_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG17_G1_I1_IG5">
+                        <Field id="0BXXXXB0013DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY13" webLength="4" wId="FG17_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120029" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120028" name="Mezőcsoport" wId="FG18">
+            <Fid>0BXXXXB0014FA</Fid>
+            <Fid>0BXXXXB0014AA</Fid>
+            <Fid>0BXXXXB0014BA</Fid>
+            <Fid>0BXXXXB0014CA</Fid>
+            <Fid>0BXXXXB0014DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG18_G1">
+                <Layout type="INLINE" wId="FG18_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG18_G1_I1_IG1">
+                        <Field id="0BXXXXB0014FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ14" webLength="1" wId="FG18_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG18_G1_I1_IG2">
+                        <Field id="0BXXXXB0014AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ14" webLength="4" wId="FG18_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG18_G1_I1_IG3">
+                        <Field id="0BXXXXB0014BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP14" webLength="2" wId="FG18_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG18_G1_I1_IG4">
+                        <Field id="0BXXXXB0014CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV14" webLength="4" wId="FG18_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG18_G1_I1_IG5">
+                        <Field id="0BXXXXB0014DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY14" webLength="4" wId="FG18_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120030" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120029" name="Mezőcsoport" wId="FG19">
+            <Fid>0BXXXXB0015FA</Fid>
+            <Fid>0BXXXXB0015AA</Fid>
+            <Fid>0BXXXXB0015BA</Fid>
+            <Fid>0BXXXXB0015CA</Fid>
+            <Fid>0BXXXXB0015DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG19_G1">
+                <Layout type="INLINE" wId="FG19_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG19_G1_I1_IG1">
+                        <Field id="0BXXXXB0015FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ15" webLength="1" wId="FG19_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG19_G1_I1_IG2">
+                        <Field id="0BXXXXB0015AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ15" webLength="4" wId="FG19_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG19_G1_I1_IG3">
+                        <Field id="0BXXXXB0015BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP15" webLength="2" wId="FG19_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG19_G1_I1_IG4">
+                        <Field id="0BXXXXB0015CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV15" webLength="4" wId="FG19_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG19_G1_I1_IG5">
+                        <Field id="0BXXXXB0015DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY15" webLength="4" wId="FG19_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120031" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120030" name="Mezőcsoport" wId="FG20">
+            <Fid>0BXXXXB0016FA</Fid>
+            <Fid>0BXXXXB0016AA</Fid>
+            <Fid>0BXXXXB0016BA</Fid>
+            <Fid>0BXXXXB0016CA</Fid>
+            <Fid>0BXXXXB0016DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG20_G1">
+                <Layout type="INLINE" wId="FG20_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG20_G1_I1_IG1">
+                        <Field id="0BXXXXB0016FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ16" webLength="1" wId="FG20_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG20_G1_I1_IG2">
+                        <Field id="0BXXXXB0016AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ16" webLength="4" wId="FG20_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG20_G1_I1_IG3">
+                        <Field id="0BXXXXB0016BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP16" webLength="2" wId="FG20_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG20_G1_I1_IG4">
+                        <Field id="0BXXXXB0016CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV16" webLength="4" wId="FG20_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG20_G1_I1_IG5">
+                        <Field id="0BXXXXB0016DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY16" webLength="4" wId="FG20_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120032" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120031" name="Mezőcsoport" wId="FG21">
+            <Fid>0BXXXXB0017FA</Fid>
+            <Fid>0BXXXXB0017AA</Fid>
+            <Fid>0BXXXXB0017BA</Fid>
+            <Fid>0BXXXXB0017CA</Fid>
+            <Fid>0BXXXXB0017DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG21_G1">
+                <Layout type="INLINE" wId="FG21_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG21_G1_I1_IG1">
+                        <Field id="0BXXXXB0017FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ17" webLength="1" wId="FG21_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG21_G1_I1_IG2">
+                        <Field id="0BXXXXB0017AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ17" webLength="4" wId="FG21_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG21_G1_I1_IG3">
+                        <Field id="0BXXXXB0017BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP17" webLength="2" wId="FG21_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG21_G1_I1_IG4">
+                        <Field id="0BXXXXB0017CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV17" webLength="4" wId="FG21_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG21_G1_I1_IG5">
+                        <Field id="0BXXXXB0017DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY17" webLength="4" wId="FG21_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120036" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120032" name="Mezőcsoport" wId="FG22">
+            <Fid>0BXXXXB0018FA</Fid>
+            <Fid>0BXXXXB0018AA</Fid>
+            <Fid>0BXXXXB0018BA</Fid>
+            <Fid>0BXXXXB0018CA</Fid>
+            <Fid>0BXXXXB0018DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG22_G1">
+                <Layout type="INLINE" wId="FG22_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG22_G1_I1_IG1">
+                        <Field id="0BXXXXB0018FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ18" webLength="1" wId="FG22_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG22_G1_I1_IG2">
+                        <Field id="0BXXXXB0018AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ18" webLength="4" wId="FG22_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG22_G1_I1_IG3">
+                        <Field id="0BXXXXB0018BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP18" webLength="2" wId="FG22_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG22_G1_I1_IG4">
+                        <Field id="0BXXXXB0018CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV18" webLength="4" wId="FG22_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG22_G1_I1_IG5">
+                        <Field id="0BXXXXB0018DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY18" webLength="4" wId="FG22_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120033" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120036" name="Mezőcsoport" wId="FG23">
+            <Fid>0BXXXXB0019FA</Fid>
+            <Fid>0BXXXXB0019AA</Fid>
+            <Fid>0BXXXXB0019BA</Fid>
+            <Fid>0BXXXXB0019CA</Fid>
+            <Fid>0BXXXXB0019DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG23_G1">
+                <Layout type="INLINE" wId="FG23_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG23_G1_I1_IG1">
+                        <Field id="0BXXXXB0019FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ19" webLength="1" wId="FG23_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG23_G1_I1_IG2">
+                        <Field id="0BXXXXB0019AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ19" webLength="4" wId="FG23_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG23_G1_I1_IG3">
+                        <Field id="0BXXXXB0019BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP19" webLength="2" wId="FG23_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG23_G1_I1_IG4">
+                        <Field id="0BXXXXB0019CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV19" webLength="4" wId="FG23_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG23_G1_I1_IG5">
+                        <Field id="0BXXXXB0019DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY19" webLength="4" wId="FG23_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120034" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120033" name="Mezőcsoport" wId="FG24">
+            <Fid>0BXXXXB0020FA</Fid>
+            <Fid>0BXXXXB0020AA</Fid>
+            <Fid>0BXXXXB0020BA</Fid>
+            <Fid>0BXXXXB0020CA</Fid>
+            <Fid>0BXXXXB0020DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG24_G1">
+                <Layout type="INLINE" wId="FG24_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG24_G1_I1_IG1">
+                        <Field id="0BXXXXB0020FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ20" webLength="1" wId="FG24_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG24_G1_I1_IG2">
+                        <Field id="0BXXXXB0020AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ20" webLength="4" wId="FG24_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG24_G1_I1_IG3">
+                        <Field id="0BXXXXB0020BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP20" webLength="2" wId="FG24_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG24_G1_I1_IG4">
+                        <Field id="0BXXXXB0020CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV20" webLength="4" wId="FG24_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG24_G1_I1_IG5">
+                        <Field id="0BXXXXB0020DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY20" webLength="4" wId="FG24_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120037" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120034" name="Mezőcsoport" wId="FG25">
+            <Fid>0BXXXXB0021FA</Fid>
+            <Fid>0BXXXXB0021AA</Fid>
+            <Fid>0BXXXXB0021BA</Fid>
+            <Fid>0BXXXXB0021CA</Fid>
+            <Fid>0BXXXXB0021DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG25_G1">
+                <Layout type="INLINE" wId="FG25_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG25_G1_I1_IG1">
+                        <Field id="0BXXXXB0021FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ21" webLength="1" wId="FG25_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG25_G1_I1_IG2">
+                        <Field id="0BXXXXB0021AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ21" webLength="4" wId="FG25_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG25_G1_I1_IG3">
+                        <Field id="0BXXXXB0021BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP21" webLength="2" wId="FG25_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG25_G1_I1_IG4">
+                        <Field id="0BXXXXB0021CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV21" webLength="4" wId="FG25_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG25_G1_I1_IG5">
+                        <Field id="0BXXXXB0021DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY21" webLength="4" wId="FG25_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120038" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120037" name="Mezőcsoport" wId="FG26">
+            <Fid>0BXXXXB0022FA</Fid>
+            <Fid>0BXXXXB0022AA</Fid>
+            <Fid>0BXXXXB0022BA</Fid>
+            <Fid>0BXXXXB0022CA</Fid>
+            <Fid>0BXXXXB0022DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG26_G1">
+                <Layout type="INLINE" wId="FG26_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG26_G1_I1_IG1">
+                        <Field id="0BXXXXB0022FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ22" webLength="1" wId="FG26_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG26_G1_I1_IG2">
+                        <Field id="0BXXXXB0022AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ22" webLength="4" wId="FG26_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG26_G1_I1_IG3">
+                        <Field id="0BXXXXB0022BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP22" webLength="2" wId="FG26_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG26_G1_I1_IG4">
+                        <Field id="0BXXXXB0022CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV22" webLength="4" wId="FG26_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG26_G1_I1_IG5">
+                        <Field id="0BXXXXB0022DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY22" webLength="4" wId="FG26_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120039" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120038" name="Mezőcsoport" wId="FG27">
+            <Fid>0BXXXXB0023FA</Fid>
+            <Fid>0BXXXXB0023AA</Fid>
+            <Fid>0BXXXXB0023BA</Fid>
+            <Fid>0BXXXXB0023CA</Fid>
+            <Fid>0BXXXXB0023DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG27_G1">
+                <Layout type="INLINE" wId="FG27_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG27_G1_I1_IG1">
+                        <Field id="0BXXXXB0023FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ23" webLength="1" wId="FG27_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG27_G1_I1_IG2">
+                        <Field id="0BXXXXB0023AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ23" webLength="4" wId="FG27_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG27_G1_I1_IG3">
+                        <Field id="0BXXXXB0023BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP23" webLength="2" wId="FG27_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG27_G1_I1_IG4">
+                        <Field id="0BXXXXB0023CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV23" webLength="4" wId="FG27_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG27_G1_I1_IG5">
+                        <Field id="0BXXXXB0023DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY23" webLength="4" wId="FG27_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120040" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120039" name="Mezőcsoport" wId="FG28">
+            <Fid>0BXXXXB0024FA</Fid>
+            <Fid>0BXXXXB0024AA</Fid>
+            <Fid>0BXXXXB0024BA</Fid>
+            <Fid>0BXXXXB0024CA</Fid>
+            <Fid>0BXXXXB0024DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG28_G1">
+                <Layout type="INLINE" wId="FG28_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG28_G1_I1_IG1">
+                        <Field id="0BXXXXB0024FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ24" webLength="1" wId="FG28_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG28_G1_I1_IG2">
+                        <Field id="0BXXXXB0024AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ24" webLength="4" wId="FG28_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG28_G1_I1_IG3">
+                        <Field id="0BXXXXB0024BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP24" webLength="2" wId="FG28_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG28_G1_I1_IG4">
+                        <Field id="0BXXXXB0024CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV24" webLength="4" wId="FG28_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG28_G1_I1_IG5">
+                        <Field id="0BXXXXB0024DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY24" webLength="4" wId="FG28_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120041" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120040" name="Mezőcsoport" wId="FG29">
+            <Fid>0BXXXXB0025FA</Fid>
+            <Fid>0BXXXXB0025AA</Fid>
+            <Fid>0BXXXXB0025BA</Fid>
+            <Fid>0BXXXXB0025CA</Fid>
+            <Fid>0BXXXXB0025DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG29_G1">
+                <Layout type="INLINE" wId="FG29_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG29_G1_I1_IG1">
+                        <Field id="0BXXXXB0025FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ25" webLength="1" wId="FG29_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG29_G1_I1_IG2">
+                        <Field id="0BXXXXB0025AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ25" webLength="4" wId="FG29_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG29_G1_I1_IG3">
+                        <Field id="0BXXXXB0025BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP25" webLength="2" wId="FG29_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG29_G1_I1_IG4">
+                        <Field id="0BXXXXB0025CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV25" webLength="4" wId="FG29_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG29_G1_I1_IG5">
+                        <Field id="0BXXXXB0025DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY25" webLength="4" wId="FG29_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120047" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120041" name="Mezőcsoport" wId="FG30">
+            <Fid>0BXXXXB0026FA</Fid>
+            <Fid>0BXXXXB0026AA</Fid>
+            <Fid>0BXXXXB0026BA</Fid>
+            <Fid>0BXXXXB0026CA</Fid>
+            <Fid>0BXXXXB0026DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG30_G1">
+                <Layout type="INLINE" wId="FG30_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG30_G1_I1_IG1">
+                        <Field id="0BXXXXB0026FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ26" webLength="1" wId="FG30_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG30_G1_I1_IG2">
+                        <Field id="0BXXXXB0026AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ26" webLength="4" wId="FG30_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG30_G1_I1_IG3">
+                        <Field id="0BXXXXB0026BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP26" webLength="2" wId="FG30_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG30_G1_I1_IG4">
+                        <Field id="0BXXXXB0026CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV26" webLength="4" wId="FG30_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG30_G1_I1_IG5">
+                        <Field id="0BXXXXB0026DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY26" webLength="4" wId="FG30_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120043" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120047" name="Mezőcsoport" wId="FG31">
+            <Fid>0BXXXXB0027FA</Fid>
+            <Fid>0BXXXXB0027AA</Fid>
+            <Fid>0BXXXXB0027BA</Fid>
+            <Fid>0BXXXXB0027CA</Fid>
+            <Fid>0BXXXXB0027DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG31_G1">
+                <Layout type="INLINE" wId="FG31_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG31_G1_I1_IG1">
+                        <Field id="0BXXXXB0027FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ27" webLength="1" wId="FG31_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG31_G1_I1_IG2">
+                        <Field id="0BXXXXB0027AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ27" webLength="4" wId="FG31_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG31_G1_I1_IG3">
+                        <Field id="0BXXXXB0027BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP27" webLength="2" wId="FG31_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG31_G1_I1_IG4">
+                        <Field id="0BXXXXB0027CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV27" webLength="4" wId="FG31_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG31_G1_I1_IG5">
+                        <Field id="0BXXXXB0027DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY27" webLength="4" wId="FG31_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120044" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120043" name="Mezőcsoport" wId="FG32">
+            <Fid>0BXXXXB0028FA</Fid>
+            <Fid>0BXXXXB0028AA</Fid>
+            <Fid>0BXXXXB0028BA</Fid>
+            <Fid>0BXXXXB0028CA</Fid>
+            <Fid>0BXXXXB0028DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG32_G1">
+                <Layout type="INLINE" wId="FG32_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG32_G1_I1_IG1">
+                        <Field id="0BXXXXB0028FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ28" webLength="1" wId="FG32_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG32_G1_I1_IG2">
+                        <Field id="0BXXXXB0028AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ28" webLength="4" wId="FG32_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG32_G1_I1_IG3">
+                        <Field id="0BXXXXB0028BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP28" webLength="2" wId="FG32_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG32_G1_I1_IG4">
+                        <Field id="0BXXXXB0028CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV28" webLength="4" wId="FG32_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG32_G1_I1_IG5">
+                        <Field id="0BXXXXB0028DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY28" webLength="4" wId="FG32_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120045" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120044" name="Mezőcsoport" wId="FG33">
+            <Fid>0BXXXXB0029FA</Fid>
+            <Fid>0BXXXXB0029AA</Fid>
+            <Fid>0BXXXXB0029BA</Fid>
+            <Fid>0BXXXXB0029CA</Fid>
+            <Fid>0BXXXXB0029DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG33_G1">
+                <Layout type="INLINE" wId="FG33_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG33_G1_I1_IG1">
+                        <Field id="0BXXXXB0029FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ29" webLength="1" wId="FG33_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG33_G1_I1_IG2">
+                        <Field id="0BXXXXB0029AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ29" webLength="4" wId="FG33_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG33_G1_I1_IG3">
+                        <Field id="0BXXXXB0029BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP29" webLength="2" wId="FG33_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG33_G1_I1_IG4">
+                        <Field id="0BXXXXB0029CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV29" webLength="4" wId="FG33_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG33_G1_I1_IG5">
+                        <Field id="0BXXXXB0029DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY29" webLength="4" wId="FG33_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120046" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120045" name="Mezőcsoport" wId="FG34">
+            <Fid>0BXXXXB0030FA</Fid>
+            <Fid>0BXXXXB0030AA</Fid>
+            <Fid>0BXXXXB0030BA</Fid>
+            <Fid>0BXXXXB0030CA</Fid>
+            <Fid>0BXXXXB0030DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG34_G1">
+                <Layout type="INLINE" wId="FG34_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG34_G1_I1_IG1">
+                        <Field id="0BXXXXB0030FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ30" webLength="1" wId="FG34_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG34_G1_I1_IG2">
+                        <Field id="0BXXXXB0030AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ30" webLength="4" wId="FG34_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG34_G1_I1_IG3">
+                        <Field id="0BXXXXB0030BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP30" webLength="2" wId="FG34_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG34_G1_I1_IG4">
+                        <Field id="0BXXXXB0030CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV30" webLength="4" wId="FG34_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG34_G1_I1_IG5">
+                        <Field id="0BXXXXB0030DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY30" webLength="4" wId="FG34_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120048" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120046" name="Mezőcsoport" wId="FG35">
+            <Fid>0BXXXXB0031FA</Fid>
+            <Fid>0BXXXXB0031AA</Fid>
+            <Fid>0BXXXXB0031BA</Fid>
+            <Fid>0BXXXXB0031CA</Fid>
+            <Fid>0BXXXXB0031DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG35_G1">
+                <Layout type="INLINE" wId="FG35_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG35_G1_I1_IG1">
+                        <Field id="0BXXXXB0031FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ31" webLength="1" wId="FG35_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG2">
+                        <Field id="0BXXXXB0031AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ31" webLength="4" wId="FG35_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG35_G1_I1_IG3">
+                        <Field id="0BXXXXB0031BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP31" webLength="2" wId="FG35_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG4">
+                        <Field id="0BXXXXB0031CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV31" webLength="4" wId="FG35_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG35_G1_I1_IG5">
+                        <Field id="0BXXXXB0031DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY31" webLength="4" wId="FG35_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120049" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120048" name="Mezőcsoport" wId="FG36">
+            <Fid>0BXXXXB0032FA</Fid>
+            <Fid>0BXXXXB0032AA</Fid>
+            <Fid>0BXXXXB0032BA</Fid>
+            <Fid>0BXXXXB0032CA</Fid>
+            <Fid>0BXXXXB0032DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG36_G1">
+                <Layout type="INLINE" wId="FG36_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG36_G1_I1_IG1">
+                        <Field id="0BXXXXB0032FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ32" webLength="1" wId="FG36_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG36_G1_I1_IG2">
+                        <Field id="0BXXXXB0032AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ32" webLength="4" wId="FG36_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG36_G1_I1_IG3">
+                        <Field id="0BXXXXB0032BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP32" webLength="2" wId="FG36_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG36_G1_I1_IG4">
+                        <Field id="0BXXXXB0032CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV32" webLength="4" wId="FG36_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG36_G1_I1_IG5">
+                        <Field id="0BXXXXB0032DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY32" webLength="4" wId="FG36_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <FieldGroup chainId="120003" chainView="HORIZONTAL" defaultGroup="false" index="-1" maxCount="99" nextId="120013" toggleSwitch="false" type="DYNAMIC" visualType="open" fgroupType="NORMAL" id="120049" name="Mezőcsoport" wId="FG37">
+            <Fid>0BXXXXB0033FA</Fid>
+            <Fid>0BXXXXB0033AA</Fid>
+            <Fid>0BXXXXB0033BA</Fid>
+            <Fid>0BXXXXB0033CA</Fid>
+            <Fid>0BXXXXB0033DA</Fid>
+            <EnabledView>HORIZONTAL</EnabledView>
+            <Layout type="GROUP" wId="FG37_G1">
+                <Layout type="INLINE" wId="FG37_G1_I1">
+                    <Layout fixGrid="false" grid="1" type="INLINE_GROUP" wId="FG37_G1_I1_IG1">
+                        <Field id="0BXXXXB0033FA" label="Sor- szám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="SORSZ33" webLength="1" wId="FG37_G1_I1_IG1_F1" calculated="true" default="false" irids="3" maxLength="2" metaType="2"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG37_G1_I1_IG2">
+                        <Field id="0BXXXXB0033AA" label="Telephely engedélyszám" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="TENGSZ33" webLength="4" wId="FG37_G1_I1_IG2_F1" calculated="false" default="false" irids="5" mask="#############" maxLength="13" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="2" type="INLINE_GROUP" wId="FG37_G1_I1_IG3">
+                        <Field id="0BXXXXB0033BA" label="Okmány típus" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="COMBOBOX" vid="OKTIP33" webLength="2" wId="FG37_G1_I1_IG3_F1" calculated="false" default="false" dynList="false" irids="8" maxLength="3" metaType="1" validation="true" valuesListIndex="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG37_G1_I1_IG4">
+                        <Field id="0BXXXXB0033CA" label="Megnevezés" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MEGNEV33" webLength="4" wId="FG37_G1_I1_IG4_F1" calculated="true" default="false" irids="8" maxLength="50" metaType="1"/>
+                    </Layout>
+                    <Layout fixGrid="false" grid="4" type="INLINE_GROUP" wId="FG37_G1_I1_IG5">
+                        <Field id="0BXXXXB0033DA" label="Mennyiség (db)" labelPosition="TOP" mandatory="false" readonly="false" searcher="false" type="TEXT" vid="MENNY33" webLength="4" wId="FG37_G1_I1_IG5_F1" calculated="false" default="false" irids="3" maxLength="10" metaType="2"/>
+                    </Layout>
+                </Layout>
+            </Layout>
+        </FieldGroup>
+        <GuiLabel grid="1" id="120056" style="text--size-18 text--bold text--align-center" label="-"/>
+        <InputRule irid="1" irule="[A-Z]"/>
+        <InputRule irid="2" irule="[0-9,.]"/>
+        <InputRule irid="3" irule="[0-9]"/>
+        <InputRule irid="4" irule="[0-9+\-,.]"/>
+        <InputRule irid="5" irule="[A-Z0-9]"/>
+        <InputRule irid="6" irule="[A-ZÁÉÍÓÖŐÚÜŰ]"/>
+        <InputRule irid="7" irule="[^0-9]"/>
+        <InputRule irid="8" irule="[\x20-\uFFFF]"/>
+        <InputRule irid="9" irule="[ X]"/>
+        <InputRule irid="10" irule="[0-9+-]"/>
+        <Menu>
+            <MenuItem id="ROOT_MENUITEM" leaf="false" name="Mezők hozzáadása" pos="0" wizard="false">
+                <MenuItem help="M_120001.html" id="120001" leaf="true" name="Azonosítás" parentId="ROOT_MENUITEM" pos="1" wizard="false">
+                    <FieldGroupId>120051</FieldGroupId>
+                    <FieldGroupId>120054</FieldGroupId>
+                    <FieldGroupId>120055</FieldGroupId>
+                    <FieldGroupId>120057</FieldGroupId>
+                </MenuItem>
+                <MenuItem help="M_120002.html" id="120002" leaf="true" name="A felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége" parentId="ROOT_MENUITEM" pos="2" wizard="false">
+                    <FieldGroupId>120013</FieldGroupId>
+                </MenuItem>
+            </MenuItem>
+            <TileMenus>
+                <TileMenuItem id="120001"/>
+                <TileMenuItem id="120002"/>
+            </TileMenus>
+        </Menu>
+        <Message id="1" msgLevel="warning">
+            <CalcId>180</CalcId>
+            <Msg>Csak publikus ONYA-n tölthető (Hibakód=&lt;180&gt;)</Msg>
+        </Message>
+        <Message id="2" msgLevel="fatalerror">
+            <CalcId>101000</CalcId>
+            <CalcId>101001</CalcId>
+            <CalcId>101002</CalcId>
+            <CalcId>101003</CalcId>
+            <CalcId>101004</CalcId>
+            <CalcId>101005</CalcId>
+            <CalcId>101006</CalcId>
+            <CalcId>101007</CalcId>
+            <CalcId>101008</CalcId>
+            <CalcId>101009</CalcId>
+            <CalcId>101010</CalcId>
+            <CalcId>101011</CalcId>
+            <CalcId>101012</CalcId>
+            <CalcId>101013</CalcId>
+            <CalcId>101014</CalcId>
+            <CalcId>101015</CalcId>
+            <CalcId>101016</CalcId>
+            <CalcId>101017</CalcId>
+            <CalcId>101018</CalcId>
+            <CalcId>101019</CalcId>
+            <CalcId>101020</CalcId>
+            <CalcId>101021</CalcId>
+            <CalcId>101022</CalcId>
+            <CalcId>101023</CalcId>
+            <CalcId>101024</CalcId>
+            <CalcId>101025</CalcId>
+            <CalcId>101026</CalcId>
+            <CalcId>101027</CalcId>
+            <CalcId>101028</CalcId>
+            <CalcId>101029</CalcId>
+            <CalcId>101030</CalcId>
+            <CalcId>101031</CalcId>
+            <CalcId>101032</CalcId>
+            <Msg>[Felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége] Hibás Telephely engedélyszám!  (Hibakód=&lt;M001&gt;)</Msg>
+        </Message>
+        <Message id="3" msgLevel="fatalerror">
+            <CalcId>101033</CalcId>
+            <Msg>[Azonosító adatok] Vagy az adószámot, vagy az adóazonosítót meg kell adni!  (Hibakód=&lt;M003&gt;)</Msg>
+        </Message>
+        <Message id="4" msgLevel="fatalerror">
+            <CalcId>101034</CalcId>
+            <Msg>[Azonosító adatok] Ha megadta a "Hivatkozott ügyszámot" , akkor jelölnie kell a "Pótlólagos igénylést" is!  (Hibakód=&lt;M004&gt;)</Msg>
+        </Message>
+        <Message id="5" msgLevel="fatalerror">
+            <CalcId>101035</CalcId>
+            <Msg>[Azonosító adatok] Pótlólagos igénylés esetén meg kell adnia a "Hivatkozott ügyszámot" !       (Hibakód=&lt;M005&gt;)</Msg>
+        </Message>
+        <Message id="6" msgLevel="fatalerror">
+            <CalcId>101036</CalcId>
+            <CalcId>101037</CalcId>
+            <CalcId>101038</CalcId>
+            <CalcId>101039</CalcId>
+            <CalcId>101040</CalcId>
+            <CalcId>101041</CalcId>
+            <CalcId>101042</CalcId>
+            <CalcId>101043</CalcId>
+            <CalcId>101044</CalcId>
+            <CalcId>101045</CalcId>
+            <CalcId>101046</CalcId>
+            <CalcId>101047</CalcId>
+            <CalcId>101048</CalcId>
+            <CalcId>101049</CalcId>
+            <CalcId>101050</CalcId>
+            <CalcId>101051</CalcId>
+            <CalcId>101052</CalcId>
+            <CalcId>101053</CalcId>
+            <CalcId>101054</CalcId>
+            <CalcId>101055</CalcId>
+            <CalcId>101056</CalcId>
+            <CalcId>101057</CalcId>
+            <CalcId>101058</CalcId>
+            <CalcId>101059</CalcId>
+            <CalcId>101060</CalcId>
+            <CalcId>101061</CalcId>
+            <CalcId>101062</CalcId>
+            <CalcId>101063</CalcId>
+            <CalcId>101064</CalcId>
+            <CalcId>101065</CalcId>
+            <CalcId>101066</CalcId>
+            <CalcId>101067</CalcId>
+            <CalcId>101068</CalcId>
+            <Msg>[Felhasználás helye, valamint az ott használni kívánt bizonylatok mennyisége] Ha  mezőcsoportban egy mező kitöltésre kerül, akkor valamennyi mező kitöltése kötelező.  (Hibakód=&lt;M002&gt;)</Msg>
+        </Message>
+        <Message id="7" msgLevel="error">
+            <CalcId>101069</CalcId>
+            <CalcId>100002</CalcId>
+            <CalcId>100003</CalcId>
+            <Msg>[Nyomtatvány] Verziokontroll=1</Msg>
+        </Message>
+        <Message id="8" msgLevel="fatalerror">
+            <CalcId>131</CalcId>
+            <Msg>[Azonosító adatok] Hibás engedélyszám!  (Hibakód=&lt;M007&gt;)</Msg>
+        </Message>
+        <Message id="9" msgLevel="fatalerror">
+            <CalcId>176</CalcId>
+            <Msg>[Azonosító adatok] Engedélyszám megadása kötelező!  (Hibakód=&lt;M008&gt;)</Msg>
+        </Message>
+        <Message id="10" msgLevel="fatalerror">
+            <CalcId>6</CalcId>
+            <Msg>[Azonosító adatok] Hibás irányítószám!  (Hibakód=&lt;M009&gt;)</Msg>
+        </Message>
+        <Message id="11" msgLevel="fatalerror">
+            <CalcId>10</CalcId>
+            <Msg>[Azonosító adatok] Hibás adószám!  (Hibakód=&lt;M006&gt;)</Msg>
+        </Message>
+        <Message id="12" msgLevel="fatalerror">
+            <CalcId>11</CalcId>
+            <Msg>[Azonosító adatok] Hibás adóazonosító!  (Hibakód=&lt;M010&gt;)</Msg>
+        </Message>
+        <Message id="13" msgLevel="fatalerror">
+            <CalcId>132</CalcId>
+            <Msg>[Azonosító adatok] Hibás dátum!  (Hibakód=&lt;M011&gt;)</Msg>
+        </Message>
+        <Message id="14" msgLevel="fatalerror">
+            <CalcId>134</CalcId>
+            <CalcId>135</CalcId>
+            <Msg>[Azonosító adatok] Felhasználási időszak csak egy éven belül!  (Hibakód=&lt;M012&gt;)</Msg>
+        </Message>
+        <Message id="15" msgLevel="fatalerror">
+            <CalcId>133</CalcId>
+            <Msg>[Azonosító adatok] Hibás dátum!   (Hibakód=&lt;M013&gt;)</Msg>
+        </Message>
+        <Message id="16" msgLevel="fatalerror">
+            <CalcId>95</CalcId>
+            <Msg>[Azonosító adatok] Hibás bejelentő azonosító!    (Hibakód=&lt;M014&gt;)</Msg>
+        </Message>
+        <Message id="17" msgLevel="error">
+            <CalcId>100006</CalcId>
+            <CalcId>100007</CalcId>
+            <CalcId>100008</CalcId>
+            <CalcId>100009</CalcId>
+            <CalcId>100010</CalcId>
+            <CalcId>100004</CalcId>
+            <CalcId>100005</CalcId>
+            <Msg>A mező kötelezően kitöltendő! (Hibakód=&lt;m001&gt;)</Msg>
+        </Message>
+        <SearchFieldGroupId>120051</SearchFieldGroupId>
+        <SearchFieldGroupId>120054</SearchFieldGroupId>
+        <SearchFieldGroupId>120055</SearchFieldGroupId>
+        <SearchFieldGroupId>120057</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <SearchFieldGroupId>120013</SearchFieldGroupId>
+        <ValuesList id="623758946" index="1">
+            <List>FLA=Bérfőzési napló</List>
+            <Value>FLA</Value>
+        </ValuesList>
+    </Form>
+</WebUIModel>
